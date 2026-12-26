@@ -88,4 +88,4 @@ This project is configured to be built with `hatchling` and published via `uv`.
 
 ## License
 
-MIT
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
